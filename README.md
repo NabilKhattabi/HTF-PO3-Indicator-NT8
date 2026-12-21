@@ -6,6 +6,9 @@ The idea is simple: keep the bigger picture visible without constantly switching
 
 Built with a focus on clean chart presentation, flexibility, and multi-timeframe analysis.
 
+<img width="1360" height="680" alt="IMG_2685" src="https://github.com/user-attachments/assets/b0d3da60-bcc5-442a-abf6-7d72bc1f105e" />
+
+
 ## Features
 
 - **Multi-Timeframe Support:** Display Minute, Daily, or Weekly candles on any lower-timeframe chart.
